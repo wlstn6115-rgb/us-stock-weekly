@@ -7,6 +7,7 @@ function Write-TextFile {
     [IO.File]::WriteAllText($Path, $Text, $Encoding)
 }
 $officialIrHostsByCompany = @{
+    'NVIDIA' = @('nvidianews.nvidia.com', 'investor.nvidia.com', 'www.sec.gov', 'sec.gov', 'data.sec.gov')
     'Amazon'    = @('ir.aboutamazon.com', 's2.q4cdn.com', 'www.sec.gov', 'sec.gov', 'data.sec.gov')
     'Alphabet'  = @('abc.xyz', 's206.q4cdn.com', 'www.sec.gov', 'sec.gov', 'data.sec.gov')
     'Meta'      = @('investor.atmeta.com', 's21.q4cdn.com', 'www.sec.gov', 'sec.gov', 'data.sec.gov')
@@ -184,6 +185,23 @@ function Get-SecAnnualCapexRecords {
 $capexTrackerItems = New-Object System.Collections.Generic.List[object]
 $capexInvestmentEvents = New-Object System.Collections.Generic.List[object]
 $verifiedWebCapexRecords = @(
+    [ordered]@{
+        date = '2026-11-17'
+        company = 'NVIDIA'
+        year = 2027
+        period = 'FY27Q3'
+        startDate = '2026-07-27'
+        endDate = '2026-10-25'
+        metricType = '분기 실제치'
+        amountBillion = 4.422
+        amountText = '$4.422B'
+        summary = 'FY27 3분기 매출 $115.844B(+103% YoY), 데이터센터 매출 $107.6B. 희석 EPS GAAP $2.70, 조정 $2.68. 유형·무형자산 매입 $4.422B, 관련 원금 상환 $0.054B, 영업현금흐름 $48.253B, 회사 발표 FCF $43.777B.'
+        source = 'NVIDIA IR'
+        sourceUrl = 'https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/'
+        requiresManualCheck = $false
+        evidence = @([ordered]@{ label = 'NVIDIA FY27 3분기 실적'; url = 'https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/' })
+        categories = @('Hyperscaler')
+    }
     [ordered]@{
         date = '2026-07-30'
         company = 'Amazon'
