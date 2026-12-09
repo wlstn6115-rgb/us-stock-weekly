@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-09",
-  "generatedAt": "2026-12-09T13:08:01.514726+09:00",
+  "generatedAt": "2026-12-09T15:53:11.449189+09:00",
   "collectionMode": "OFFICIAL_LIVE_LOOKUP",
   "methodology": {
     "scope": "요청한 6개 기관 13F 및 낸시 펠로시 최신 의회 PTR",
@@ -33,7 +33,7 @@
         "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/60471.xml"
       ],
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001067983.json",
-      "latestCheckAt": "2026-12-09T13:07:58.651043+09:00",
+      "latestCheckAt": "2026-12-09T15:53:08.830953+09:00",
       "latestObservedFilingDate": "2026-11-16",
       "priorReportPeriod": "2026-06-30",
       "priorSourceUrl": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/0001193125-26-352200-index.htm",
@@ -590,7 +590,7 @@
         "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/form13f_20260930.xml"
       ],
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001536411.json",
-      "latestCheckAt": "2026-12-09T13:07:58.990236+09:00",
+      "latestCheckAt": "2026-12-09T15:53:09.199779+09:00",
       "latestObservedFilingDate": "2026-11-16",
       "priorReportPeriod": "2026-06-30",
       "priorSourceUrl": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000006/0001536411-26-000006-index.htm",
@@ -1743,7 +1743,7 @@
         "https://www.sec.gov/Archives/edgar/data/1562087/000131586326000787/thiel3q2026.inftbl.xml"
       ],
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001562087.json",
-      "latestCheckAt": "2026-12-09T13:07:59.270657+09:00",
+      "latestCheckAt": "2026-12-09T15:53:09.478745+09:00",
       "latestObservedFilingDate": "2026-11-16",
       "priorReportPeriod": "2026-06-30",
       "priorSourceUrl": "https://www.sec.gov/Archives/edgar/data/1562087/000131586326000593/0001315863-26-000593-index.htm",
@@ -1874,7 +1874,7 @@
         "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/infotable.xml"
       ],
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0002026053.json",
-      "latestCheckAt": "2026-12-09T13:07:59.913609+09:00",
+      "latestCheckAt": "2026-12-09T15:53:10.066031+09:00",
       "latestObservedFilingDate": "2026-11-16",
       "priorReportPeriod": "2026-06-30",
       "priorSourceUrl": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005426/0001172661-26-005426-index.htm",
@@ -2203,7 +2203,7 @@
         "https://www.sec.gov/Archives/edgar/data/1608046/000119312526456954/60568.xml"
       ],
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0001608046.json",
-      "latestCheckAt": "2026-12-09T13:08:00.281892+09:00",
+      "latestCheckAt": "2026-12-09T15:53:10.440218+09:00",
       "latestObservedFilingDate": "2026-11-12",
       "priorReportPeriod": "2026-06-30",
       "priorSourceUrl": "https://www.sec.gov/Archives/edgar/data/1608046/000119312526347818/0001193125-26-347818-index.htm",
@@ -11650,7 +11650,7 @@
         "https://www.sec.gov/Archives/edgar/data/850529/000085052926000009/2026q313f2.xml"
       ],
       "submissionsUrl": "https://data.sec.gov/submissions/CIK0000850529.json",
-      "latestCheckAt": "2026-12-09T13:08:00.849840+09:00",
+      "latestCheckAt": "2026-12-09T15:53:10.895820+09:00",
       "latestObservedFilingDate": "2026-11-06",
       "priorReportPeriod": "2026-06-30",
       "priorSourceUrl": "https://www.sec.gov/Archives/edgar/data/850529/000085052926000006/0000850529-26-000006-index.htm",
@@ -29710,7 +29710,7 @@
       "isAmendment": false,
       "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf",
       "indexUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.zip",
-      "latestCheckAt": "2026-12-09T13:08:01.513726+09:00",
+      "latestCheckAt": "2026-12-09T15:53:11.449189+09:00",
       "positionCount": null,
       "reportedValueUsd": null,
       "holdings": [],
