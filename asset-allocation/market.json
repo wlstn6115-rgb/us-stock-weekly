@@ -1,254 +1,254 @@
 {
   "result": {
-    "market_date": "2026-12-18",
-    "generated_at": "2026-12-21T10:21:06.615670+00:00",
-    "available_at": "2026-12-21T10:20:55.591502+00:00",
+    "market_date": "2026-12-21",
+    "generated_at": "2026-12-22T10:13:38.170604+00:00",
+    "available_at": "2026-12-22T10:13:26.627998+00:00",
     "config_hash": "f975b97fcfef2b127c857b5225db0b8df5f8755e6182f9382797f5299ba38811",
     "regime": "normal",
     "stress": 0,
     "scores": {
       "QQQ": {
-        "current_score": 58.95706481790833,
+        "current_score": 61.17773885144983,
         "data_coverage": 1.0,
         "usable": true,
         "contributions": [
           {
             "factor": "equity_trend",
-            "weight": 0.24358906144450457,
+            "weight": 0.24519179608337843,
             "base_weight": 0.25,
-            "weight_change": 0.0021369795184984774,
-            "points": 7.577789473206659,
+            "weight_change": 0.001602734638873865,
+            "points": 9.300954363149176,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "relative_equity",
-            "weight": 0.19487124915560367,
+            "weight": 0.19615343686670275,
             "base_weight": 0.2,
-            "weight_change": 0.001709583614798782,
-            "points": 4.946878800680231,
+            "weight_change": 0.0012821877110990865,
+            "points": 4.677422309162531,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
+          },
+          {
+            "factor": "dollar",
+            "weight": 0.15387255342473843,
+            "base_weight": 0.15,
+            "weight_change": -0.0012908511415794799,
+            "points": 0.7139515116474972,
+            "data_status": "ok",
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "liquidity",
-            "weight": 0.19949174541181658,
+            "weight": 0.19961880905886242,
             "base_weight": 0.2,
-            "weight_change": 0.00016941819606114406,
-            "points": 0.6740458401379108,
+            "weight_change": 0.00012706364704584416,
+            "points": 0.6744751647826334,
             "data_status": "ok",
             "latest_observation": "2026-12-16"
           },
           {
-            "factor": "dollar",
-            "weight": 0.15516340456631791,
-            "base_weight": 0.15,
-            "weight_change": -0.0017211348554393158,
-            "points": -2.0193813060729804,
-            "data_status": "ok",
-            "latest_observation": "2026-12-18"
-          },
-          {
             "factor": "nominal_yield",
-            "weight": 0.20688453942175722,
+            "weight": 0.20516340456631793,
             "base_weight": 0.2,
-            "weight_change": -0.0022948464739190877,
-            "points": -2.222267990043488,
+            "weight_change": -0.001721134855439288,
+            "points": -4.189064497292002,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           }
         ],
-        "market_change_at_current_weights": -4.379954133375634,
-        "weight_change_effect": 0.13658415661697632,
-        "score_1d_change": -4.2433699767586575,
-        "score_1d_reference_date": "2026-12-17",
-        "score_1w_change": 5.254820529157101,
-        "score_1w_reference_date": "2026-12-11",
-        "score_1m_change": 16.625926389636298,
-        "score_1m_reference_date": "2026-11-18",
-        "recommendation": "Hold"
+        "market_change_at_current_weights": 2.102549016990025,
+        "weight_change_effect": 0.118125016551474,
+        "score_1d_change": 2.220674033541499,
+        "score_1d_reference_date": "2026-12-18",
+        "score_1w_change": null,
+        "score_1w_reference_date": null,
+        "score_1m_change": 21.955115146506373,
+        "score_1m_reference_date": "2026-11-19",
+        "recommendation": "분할매수 추천"
       },
       "BTC": {
-        "current_score": 49.642270327153184,
+        "current_score": 49.815063654101586,
         "data_coverage": 1.0,
         "usable": true,
         "contributions": [
           {
-            "factor": "btc_trend",
-            "weight": 0.243338890487554,
-            "base_weight": 0.25,
-            "weight_change": 0.0022203698374820002,
-            "points": 1.9084061818298959,
+            "factor": "dollar",
+            "weight": 0.20496137811961498,
+            "base_weight": 0.2,
+            "weight_change": -0.0016537927065383151,
+            "points": 0.9509979686496005,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
+          },
+          {
+            "factor": "liquidity",
+            "weight": 0.24931091970560904,
+            "base_weight": 0.25,
+            "weight_change": 0.00022969343146364563,
+            "points": 0.8423756480831736,
+            "data_status": "ok",
+            "latest_observation": "2026-12-16"
+          },
+          {
+            "factor": "btc_trend",
+            "weight": 0.2450041678656655,
+            "base_weight": 0.25,
+            "weight_change": 0.0016652773781115071,
+            "points": 0.7884037312863625,
+            "data_status": "ok",
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "btc_gold",
-            "weight": 0.14600333429253237,
+            "weight": 0.14700250071939927,
             "base_weight": 0.15,
-            "weight_change": 0.001332221902489189,
-            "points": 1.245798195222155,
+            "weight_change": 0.0009991664268668987,
+            "points": 0.3719909189196669,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
-          },
-          {
-            "factor": "liquidity",
-            "weight": 0.2490812262741454,
-            "base_weight": 0.25,
-            "weight_change": 0.00030625790861821267,
-            "points": 0.841599556312231,
-            "data_status": "ok",
-            "latest_observation": "2026-12-16"
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "nominal_yield",
-            "weight": 0.15496137811961497,
+            "weight": 0.15372103358971123,
             "base_weight": 0.15,
-            "weight_change": -0.0016537927065383151,
-            "points": -1.6645309081613768,
+            "weight_change": -0.0012403445299037363,
+            "points": -3.1387046128372194,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
-          },
-          {
-            "factor": "dollar",
-            "weight": 0.2066151708261533,
-            "base_weight": 0.2,
-            "weight_change": -0.002205056942051087,
-            "points": -2.689002698049722,
-            "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           }
         ],
-        "market_change_at_current_weights": -1.9644592868549893,
-        "weight_change_effect": 0.017589251873502576,
-        "score_1d_change": -1.9468700349814867,
-        "score_1d_reference_date": "2026-12-17",
-        "score_1w_change": -1.9085906416504201,
-        "score_1w_reference_date": "2026-12-11",
-        "score_1m_change": 17.304229156732703,
-        "score_1m_reference_date": "2026-11-18",
+        "market_change_at_current_weights": 0.11558496858069134,
+        "weight_change_effect": 0.05720835836770988,
+        "score_1d_change": 0.17279332694840122,
+        "score_1d_reference_date": "2026-12-18",
+        "score_1w_change": null,
+        "score_1w_reference_date": null,
+        "score_1m_change": 16.760707429103213,
+        "score_1m_reference_date": "2026-11-19",
         "recommendation": "Hold"
       },
       "GOLD": {
-        "current_score": 41.01944693963198,
+        "current_score": 44.03000269322927,
         "data_coverage": 1.0,
         "usable": true,
         "contributions": [
           {
+            "factor": "dollar",
+            "weight": 0.2553999812439016,
+            "base_weight": 0.25,
+            "weight_change": -0.0017999937479672434,
+            "points": 1.1850274699770484,
+            "data_status": "ok",
+            "latest_observation": "2026-12-21"
+          },
+          {
             "factor": "liquidity",
-            "weight": 0.14892000375121967,
+            "weight": 0.14919000281341474,
             "base_weight": 0.15,
-            "weight_change": 0.00035999874959344313,
-            "points": 0.5031732457632099,
+            "weight_change": 0.0002699990621950754,
+            "points": 0.5040855228318075,
             "data_status": "ok",
             "latest_observation": "2026-12-16"
           },
           {
             "factor": "gold_trend",
-            "weight": 0.29109003094756225,
+            "weight": 0.29331752321067167,
             "base_weight": 0.3,
-            "weight_change": 0.002969989684145913,
-            "points": -0.9076993227961331,
+            "weight_change": 0.0022274922631094207,
+            "points": 0.221575104599513,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
-          },
-          {
-            "factor": "nominal_yield",
-            "weight": 0.2057599799934951,
-            "base_weight": 0.2,
-            "weight_change": -0.0019199933311650486,
-            "points": -2.210188438679653,
-            "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "equity_trend",
-            "weight": 0.09703001031585409,
+            "weight": 0.09777250773689057,
             "base_weight": 0.1,
-            "weight_change": 0.0009899965613819756,
-            "points": -3.018497572905692,
+            "weight_change": 0.0007424974210364782,
+            "points": -3.7088420043313004,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           },
           {
-            "factor": "dollar",
-            "weight": 0.25719997499186886,
-            "base_weight": 0.25,
-            "weight_change": -0.0023999916639563246,
-            "points": -3.347340971749749,
+            "factor": "nominal_yield",
+            "weight": 0.20431998499512133,
+            "base_weight": 0.2,
+            "weight_change": -0.0014399949983737725,
+            "points": -4.1718433998478,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           }
         ],
-        "market_change_at_current_weights": -8.258665930806963,
-        "weight_change_effect": 0.002366522095094581,
-        "score_1d_change": -8.256299408711868,
-        "score_1d_reference_date": "2026-12-17",
-        "score_1w_change": -11.032051101699736,
-        "score_1w_reference_date": "2026-12-11",
-        "score_1m_change": 1.0576574749406333,
-        "score_1m_reference_date": "2026-11-18",
+        "market_change_at_current_weights": 3.0007937660503003,
+        "weight_change_effect": 0.009761987546987427,
+        "score_1d_change": 3.0105557535972878,
+        "score_1d_reference_date": "2026-12-18",
+        "score_1w_change": null,
+        "score_1w_reference_date": null,
+        "score_1m_change": 0.21350155228500967,
+        "score_1m_reference_date": "2026-11-19",
         "recommendation": "Hold"
       },
       "CASH": {
-        "current_score": 44.17649336379954,
+        "current_score": 41.10604393463144,
         "data_coverage": 1.0,
         "usable": true,
         "contributions": [
           {
-            "factor": "dollar",
-            "weight": 0.20644537297803858,
+            "factor": "nominal_yield",
+            "weight": 0.20483402973352893,
             "base_weight": 0.2,
-            "weight_change": -0.0021484576593461813,
-            "points": 2.6867928561011474,
+            "weight_change": -0.0016113432445096498,
+            "points": 4.182339260784769,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           },
           {
-            "factor": "nominal_yield",
-            "weight": 0.20644537297803858,
-            "base_weight": 0.2,
-            "weight_change": -0.0021484576593461813,
-            "points": 2.217550646094516,
+            "factor": "btc_trend",
+            "weight": 0.14694016203037266,
+            "base_weight": 0.15,
+            "weight_change": 0.0010199459898757868,
+            "points": -0.4728416378781256,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "liquidity",
-            "weight": 0.14934860592243226,
+            "weight": 0.1495114544418242,
             "base_weight": 0.15,
-            "weight_change": 0.0002171313591892432,
-            "points": -0.5046214135056072,
+            "weight_change": 0.00016284851939193934,
+            "points": -0.5051716486386056,
             "data_status": "ok",
             "latest_observation": "2026-12-16"
           },
           {
-            "factor": "btc_trend",
-            "weight": 0.14592021604049688,
-            "base_weight": 0.15,
-            "weight_change": 0.0013599279865010583,
-            "points": -1.1443918470561174,
+            "factor": "dollar",
+            "weight": 0.20483402973352893,
+            "base_weight": 0.2,
+            "weight_change": -0.0016113432445096498,
+            "points": -0.9504070863205016,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           },
           {
             "factor": "equity_trend",
-            "weight": 0.29184043208099375,
+            "weight": 0.2938803240607453,
             "base_weight": 0.3,
-            "weight_change": 0.0027198559730021166,
-            "points": -9.078836877834398,
+            "weight_change": 0.0020398919797515735,
+            "points": -11.147874953316098,
             "data_status": "ok",
-            "latest_observation": "2026-12-18"
+            "latest_observation": "2026-12-21"
           }
         ],
-        "market_change_at_current_weights": 3.1492273563659907,
-        "weight_change_effect": -0.09882579837862693,
-        "score_1d_change": 3.050401557987364,
-        "score_1d_reference_date": "2026-12-17",
-        "score_1w_change": -5.369092092319093,
-        "score_1w_reference_date": "2026-12-11",
-        "score_1m_change": -21.254489884933577,
-        "score_1m_reference_date": "2026-11-18",
+        "market_change_at_current_weights": -2.960162087272117,
+        "weight_change_effect": -0.1102873418959831,
+        "score_1d_change": -3.0704494291681,
+        "score_1d_reference_date": "2026-12-18",
+        "score_1w_change": null,
+        "score_1w_reference_date": null,
+        "score_1m_change": -24.515520187710642,
+        "score_1m_reference_date": "2026-11-19",
         "recommendation": "Hold"
       }
     },
